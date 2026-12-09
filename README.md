@@ -6,13 +6,13 @@
 
 ### 重要： 
 
-1. 目前该程序能在VScode的Terminal环境下运行流畅，但是直接打开exe文件会有长宽适配和帧刷新问题。默认的适配显示长宽是Windows环境，1080p，100%缩放的VScode中Terminal。如果在其他环境测试请务必调试'config.txt'中的字符画长宽（单位：字符数量） 
+1. 开始程序前请在'config.txt'中调整默认的字符画长宽，防止画面撕裂。（单位：字符数量） 
 
 2. 原版与SP版本的唯一区别是SP版本在尝试全屏化后会有一个手动提示需要全屏化的页面，防止全屏化失败后显示出撕裂的主菜单。若该程序无法正确自动全屏化窗口，可以使用SP版本。
 
 #### Important: 
 
-1. Currently, the program can run smoothly in the VScode Terminal environment, but there may be issues with length and width adaptation and frame refresh when directly opening .exe file. The default adaptation display length and width is Windows environment, 1080p, and Terminal in VScode with 100% scaling. If testing in other environments, please be sure to debug the displaying length and width (unit: number of characters) in 'config. txt'. 
+1. Before starting the program, adjust the default character width and height in 'config.txt' to prevent screen tearing. (Unit: character count)
 2. The only difference between the original version and the SP version is that the SP version will have a manual prompt for full-screening after attempting full screen, to prevent the main menu from tearing after full screen failure. If the program cannot automatically full screen the window correctly, the SP version can be used.
 
 ## CN
@@ -45,9 +45,7 @@
 
 如果直接打开程序发生屏幕刷新问题，请在VScode的terminal环境下尝试打开！
 
-ACSLL画的默认适应分辨率为1080p屏幕+VScode的独立Terminal
-
-若屏幕撕裂即为字符画长宽未对准，请调整config.txt中的长宽信息（单位：横向字符数量，纵向字符数量）
+若屏幕撕裂即为config中的长宽设定错误，请调整config.txt中的长宽信息（单位：横向字符数量，纵向字符数量）
 
 ## EN
 
@@ -74,7 +72,6 @@ Regarding importing maps: Place the custom level map files in the ‘/map’ fol
 #### Precautions
 
 If there is a screen refresh issue when opening the program directly, please try opening it in the VScode terminal environment! 
-The default adaptive resolution for ACSLL drawing is 1080p screen+VScode independent terminal 
-If the screen tears, it means that the character drawing is not aligned in length and width. Please adjust the length and width information in the ‘config.txt’ file (unit: horizontal character count, vertical character count)
+If the screen tears, it means the width and height settings in the config are incorrect. Please adjust the width and height information in the config.txt file (unit: horizontal character count, vertical character count)
 
 Note: The English introduction is generated using translation software and personally proofread, verified, and modified. There may be inaccuracies.
